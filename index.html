@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nave Mãe Analytics</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f111a;
+    color: #f1f1f5;
+}
+header {
+    background: #171b29;
+    padding: 25px;
+    border-bottom: 1px solid #303449;
+}
+header h1 {
+    margin: 0;
+    color: #a78bfa;
+    font-size: 28px;
+}
+header p {
+    color: #a0a5b5;
+}
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+}
+.notice {
+    background: #27213e;
+    color: #d8c9ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+.card, .panel {
+    background: #1b1f2e;
+    border: 1px solid #303449;
+    padding: 22px;
+    border-radius: 12px;
+}
+.card span {
+    color: #a0a5b5;
+    font-size: 14px;
+}
+.card h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+.panel {
+    margin-top: 25px;
+    overflow-x: auto;
+}
+.chart {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    height: 210px;
+    padding-top: 15px;
+}
+.column {
+    flex: 1;
+    min-width: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: #b6b9c8;
+}
+.bar {
+    background: linear-gradient(#a78bfa, #6941c6);
+    border-radius: 5px 5px 0 0;
+    margin-bottom: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #303449;
+}
+th {
+    color: #a78bfa;
+}
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #a0a5b5;
+    font-size: 13px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>NAVE MÃE | Analytics</h1>
+    <p>Inteligência comercial e monitoramento de vendas</p>
+</header>
+
+<main>
+    <div class="notice">
+        Ambiente demonstrativo — todos os dados são fictícios.
+        A integração com o Mercado Livre está em desenvolvimento.
+    </div>
+
+    <section class="cards">
+        <div class="card">
+            <span>Faturamento diário</span>
+            <h2>R$ 329,97</h2>
+        </div>
+        <div class="card">
+            <span>Vendas</span>
+            <h2>3</h2>
+        </div>
+        <div class="card">
+            <span>Visitas</span>
+            <h2>120</h2>
+        </div>
+        <div class="card">
+            <span>Taxa de conversão</span>
+            <h2>2,50%</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Movimentação por horário</h2>
+        <p>Visitas simuladas em intervalos de duas horas.</p>
+        <div class="chart" id="chart"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Desempenho dos produtos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Visitas</th>
+                    <th>Vendas</th>
+                    <th>Conversão</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Camisetas 30.1</td>
+                    <td>60</td>
+                    <td>2</td>
+                    <td>3,33%</td>
+                </tr>
+                <tr>
+                    <td>Oversized Suedine</td>
+                    <td>35</td>
+                    <td>1</td>
+                    <td>2,86%</td>
+                </tr>
+                <tr>
+                    <td>Camisetas infantis</td>
+                    <td>25</td>
+                    <td>0</td>
+                    <td>0%</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="panel">
+        <h2>Sobre o aplicativo</h2>
+        <p>
+            Nave Mãe Analytics é um projeto de uso interno
+            destinado ao acompanhamento de vendas, visitas,
+            conversão e desempenho de anúncios.
+        </p>
+        <p>
+            A integração planejada utilizará a API oficial
+            do Mercado Livre, mediante autorização do titular
+            da conta, para consulta de informações comerciais.
+        </p>
+        <p>
+            O sistema não pretende modificar preços,
+            estoque ou publicações automaticamente.
+        </p>
+    </section>
+
+    <section class="panel">
+        <h2>Rotina de monitoramento planejada</h2>
+        <table>
+            <tr>
+                <th>Frequência</th>
+                <th>Atividade</th>
+            </tr>
+            <tr>
+                <td>A cada hora</td>
+                <td>Consulta de movimentações</td>
+            </tr>
+            <tr>
+                <td>12:00</td>
+                <td>Relatório parcial</td>
+            </tr>
+            <tr>
+                <td>00:00</td>
+                <td>Fechamento diário</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="panel">
+        <h2>Privacidade e segurança</h2>
+        <p>
+            Esta demonstração não solicita credenciais,
+            não consulta contas do Mercado Livre e não
+            coleta dados pessoais por meio de seu código.
+        </p>
+        <p>
+            A futura integração deverá manter credenciais
+            e informações comerciais em ambiente protegido,
+            separado desta página pública.
+        </p>
+    </section>
+</main>
+
+<footer>
+    Nave Mãe Analytics &copy; 2026 |
+    Desenvolvido por Ana Beatriz Viana
+</footer>
+
+<script>
+const visits = [2, 1, 2, 5, 8, 12, 18, 20, 22, 15, 10, 5];
+const chart = document.getElementById("chart");
+
+visits.forEach((value, index) => {
+    const column = document.createElement("div");
+    column.className = "column";
+
+    const hour = String(index * 2).padStart(2, "0");
+
+    column.innerHTML = `
+        <div>${value}</div>
+        <div class="bar"
+             style="height:${value * 7}px">
+        </div>
+        <span>${hour}h</span>
+    `;
+
+    chart.appendChild(column);
+});
+</script>
+
+</body>
+</html>
